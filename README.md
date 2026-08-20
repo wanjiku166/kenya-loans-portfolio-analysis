@@ -238,6 +238,6 @@ The project demonstrates practical capabilities in:
 
 ### Mary Njeri Wanjiku
 
-**Data Analyst | Power BI | SQL | Excel | Business Analytics**
+**Data Analyst | Power BI, SQL, DAX | Business Intelligence & Financial Analytics**
 
 [LinkedIn](https://linkedin.com/in/mary-wanjiku-06a253313) | [GitHub](https://github.com/wanjiku166)
