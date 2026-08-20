@@ -96,7 +96,7 @@ The Power BI report contains five analytical pages covering portfolio performanc
 
 Provides a high-level view of the loan portfolio, including portfolio KPIs, loan status, portfolio composition, trends, and geographic analysis.
 
-![Executive Overview](./Dashboard_Screenshots/Page%201_Executive_Overview.png)
+![Executive Overview](./Page%201_Executive_Overview.png)
 
 ---
 
@@ -104,7 +104,7 @@ Provides a high-level view of the loan portfolio, including portfolio KPIs, loan
 
 Focuses on credit-risk performance, including credit scores, defaulted loans, high-risk customers, NPL ratio, credit-score bands, county risk, and product-level defaults.
 
-![Credit Risks](./Dashboard_Screenshots/Page%202_Credit_Risks.png)
+![Credit Risks](./Page%202_Credit_Risks.png)
 
 ---
 
@@ -112,7 +112,7 @@ Focuses on credit-risk performance, including credit scores, defaulted loans, hi
 
 Analyzes customer characteristics including age, income, gender, occupation, and average loan size.
 
-![Customer Insights](./Dashboard_Screenshots/Page%203_Customer_Insights.png)
+![Customer Insights](./Page%203_Customer_Insights.png)
 
 ---
 
@@ -120,7 +120,7 @@ Analyzes customer characteristics including age, income, gender, occupation, and
 
 Provides branch-level analysis of portfolio size, outstanding balances, branch performance, and monthly trends.
 
-![Branch Performance](./Dashboard_Screenshots/Page%204_Branch_Performance.png)
+![Branch Performance](./Page%204_Branch_Performance.png)
 
 ---
 
@@ -128,7 +128,7 @@ Provides branch-level analysis of portfolio size, outstanding balances, branch p
 
 Analyzes loan performance by interest-rate bands, outstanding balance, repayment channels, loan terms, and portfolio KPIs.
 
-![Loan Performance](./Dashboard_Screenshots/Page%205_Loan_Performance.png)
+![Loan Performance](./Page%205_Loan_Performance.png)
 
 ---
 
